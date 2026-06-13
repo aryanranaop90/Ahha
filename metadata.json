@@ -1,0 +1,6 @@
+{
+  "name": "Pay Tube",
+  "description": "A high-fidelity gaming reward-centric app with safe Unity Ads integration and a robust admin dashboard for tracking entries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
